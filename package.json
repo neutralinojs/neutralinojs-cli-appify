@@ -4,7 +4,8 @@
   "description": "Convert any SPA to a lightweight desktop app - Appify plugin for Neutralinojs CLI",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:getTitle": "node scripts/test-getTitle.js"
   },
   "repository": {
     "type": "git",
